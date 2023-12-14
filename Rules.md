@@ -8,7 +8,7 @@ Every Esperanto keyboard layout must:
   the keys of the first language are more important and must not be changed.
   In other words, Esperanto must find other keys. This ensures that
   the keyboard layout is logical and expected._
-- Be stored in the `layouts/xx[-yy]` folder.  
+- Be stored in the `xx[-yy]` folder.  
   _There is a lot of languages and layouts, so it makes sense
   to organize layouts accordingly._
   - If it's based on a language that has only one layout, the layout must
@@ -19,21 +19,17 @@ Every Esperanto keyboard layout must:
     be stored in the `xx-yy` folder, where `yy` is
     the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
     two-letter country code. `xx` is explained above.
-- Be named (file name) as an operating system, the layout is intended for.  
-  _There is a lot of operating systems, so it makes sense to organize
-  layouts accordingly. For example, `windows.klc`._
-- Have the following properties in Microsoft Keyboard Layout Creator.
-  - Project name: `xxyyeo`, where `xx` and `yy` come from the name of the folder
-    that contains the `windows.klc` file.  
-    _This is the name of a DLL file, which will be installed into
-    `C:\Windows\System32`. It can't be longer than 8 characters, so it makes
-    sense to keep the name as short as possible, and unique for each layout._
-  - Description: `original layout, Esperanto`.  
-    _For example, if `original layout` is `English (US)`, then the description
-    must be `English (US), Esperanto`. It will be shown in the language selector._
-  - Company: `Klavaro`.  
+- Have the following properties.
+  - `company`: `Klavaro`.  
     _The project name._
-  - Copyright: empty.
+  - `fullName`: `original layout, Esperanto`.  
+    _For example, if `original layout` is `English (US)`, then `fullName`
+    must be `English (US), Esperanto`. It will be shown in the language selector._
+  - `localeId`: as defined by MSKLC (Microsoft Keyboard Layout Creator).
+  - `name`: `xxyyeo`, where `xx` and `yy` come from the name of the folder
+    that contains the `.json` file.  
+    _Unique enough to not cause collisions on different operating systems._
+
 
 Every file in this repository must:
 - Have a lowercase name.  
