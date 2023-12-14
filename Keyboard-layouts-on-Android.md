@@ -1,0 +1,1 @@
+The keyboard on your Android device may already support Esperanto. If not, install the [Gboard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin) app.
